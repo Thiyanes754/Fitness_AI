@@ -1,0 +1,40 @@
+.voice-player-container {
+  padding: 1rem;
+  text-align: center;
+}
+
+.voice-btn {
+  padding: 1rem 2rem;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.voice-btn:hover {
+  background: #218838;
+}
+
+.voice-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.voice-btn.playing {
+  background: #dc3545;
+}
+
+.voice-btn.playing:hover {
+  background: #c82333;
+}
+
+.voice-error {
+  margin-top: 0.5rem;
+  color: #dc3545;
+  font-size: 0.9rem;
+}
+

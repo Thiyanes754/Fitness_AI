@@ -1,0 +1,48 @@
+.motivation-container {
+  padding: 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.motivation-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.motivation-title {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.motivation-quote {
+  font-size: 1.2rem;
+  font-style: italic;
+  margin: 1rem 0;
+  line-height: 1.6;
+}
+
+.refresh-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+.refresh-btn:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+.loading-quote {
+  padding: 1rem;
+  font-size: 1rem;
+}
+
